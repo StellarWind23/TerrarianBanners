@@ -26,7 +26,7 @@ public class TBComponentTypes {
                 .persistent(Identifier.CODEC)
                 .networkSynchronized(Identifier.STREAM_CODEC));
 
-        SHIELD_MOB_BANNER = registerComponent("shield_banner", b -> b
+        SHIELD_MOB_BANNER = registerComponent("shield_mob_banner", b -> b
                 .persistent(ShieldMobBanner.CODEC).networkSynchronized(ShieldMobBanner.STREAM_CODEC));
 
         //Register stuff here ▲▲▲

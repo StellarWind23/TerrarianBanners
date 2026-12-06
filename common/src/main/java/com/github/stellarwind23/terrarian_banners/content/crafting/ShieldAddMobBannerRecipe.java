@@ -1,6 +1,5 @@
 package com.github.stellarwind23.terrarian_banners.content.crafting;
 
-import com.github.stellarwind22.shieldlib.init.ShieldLib;
 import com.github.stellarwind22.shieldlib.lib.object.ShieldLibUtils;
 import com.github.stellarwind23.terrarian_banners.content.component.TBComponentTypes;
 import com.github.stellarwind23.terrarian_banners.content.item.TBItems;
@@ -24,7 +23,7 @@ public class ShieldAddMobBannerRecipe extends CustomRecipe {
     public boolean matches(@NonNull CraftingInput input, Level level) { return !assemble(input, level.registryAccess()).isEmpty(); }
 
     @Override
-    public ItemStack assemble(CraftingInput input, HolderLookup.@NonNull Provider provider) {
+    public @NonNull ItemStack assemble(CraftingInput input, HolderLookup.@NonNull Provider provider) {
         ItemStack shield = ItemStack.EMPTY, banner = ItemStack.EMPTY;
         for (int i = 0; i < input.size(); i++) {
             ItemStack s = input.getItem(i);
@@ -41,7 +40,7 @@ public class ShieldAddMobBannerRecipe extends CustomRecipe {
         }
 
         ItemStack out = shield.copyWithCount(1);
-        out.set(TBComponentTypes.SHIELD_MOB_BANNER.get(), new ShieldMobBanner(mob, shield.));
+        out.set(TBComponentTypes.SHIELD_MOB_BANNER.get(), new ShieldMobBanner(mob));
         return out;
     }
 
