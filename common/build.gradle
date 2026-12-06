@@ -14,6 +14,7 @@ dependencies {
     //DO NOT USE ANY FABRIC SPECIFIC CLASSES!!!
     modImplementation "net.fabricmc:fabric-loader:$rootProject.fabric_loader_version"
     modImplementation "maven.modrinth:midnightlib:${project.midnightlib_version}+${project.minecraft_version}-fabric"
+    modImplementation "maven.modrinth:shieldlib:${rootProject.shieldlib_version}+${project.minecraft_version}-fabric"
 }
 
 sourceSets {

@@ -33,6 +33,7 @@
     "minecraft": "~${minecraft_version}",
     "java": ">=${java_version}",
     "architectury": ">=${architectury_api_version}",
+    "shieldlib": ">=${shieldlib_version}",
     "fabric-api": "*"
   }
 }

@@ -66,6 +66,9 @@ dependencies {
     //Midnight lib
     modImplementation "maven.modrinth:midnightlib:${project.midnightlib_version}+${project.minecraft_version}-fabric"
 
+    //Shield lib
+    modImplementation "maven.modrinth:shieldlib:${rootProject.shieldlib_version}+${project.minecraft_version}-fabric"
+
     common(project(path: ':common', configuration: 'namedElements')) { transitive false }
     shadowBundle project(path: ':common', configuration: 'transformProductionFabric')
 }
@@ -85,7 +88,8 @@ processResources {
             fabric_api_version       : rootProject.fabric_api_version,
             fabric_loader_version    : rootProject.fabric_loader_version,
             minecraft_version        : rootProject.minecraft_version,
-            architectury_api_version : rootProject.architectury_api_version
+            architectury_api_version : rootProject.architectury_api_version,
+            shieldlib_version        : rootProject.shieldlib_version
     ]
 
     inputs.properties properties

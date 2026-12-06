@@ -42,6 +42,9 @@ dependencies {
     //Midnight lib
     modImplementation "maven.modrinth:midnightlib:${project.midnightlib_version}+${project.minecraft_version}-neoforge"
 
+    //Shield lib
+    modImplementation "maven.modrinth:shieldlib:${rootProject.shieldlib_version}+${project.minecraft_version}-neoforge"
+
     common(project(path: ':common', configuration: 'namedElements')) { transitive false }
     shadowBundle project(path: ':common', configuration: 'transformProductionNeoForge')
 }
@@ -59,7 +62,8 @@ processResources {
             java_version             : rootProject.java_version,
             neoforge_version         : rootProject.neoforge_version,
             minecraft_version        : rootProject.minecraft_version,
-            architectury_api_version : rootProject.architectury_api_version
+            architectury_api_version : rootProject.architectury_api_version,
+            shieldlib_version        : rootProject.shieldlib_version
     ]
 
     inputs.properties properties
