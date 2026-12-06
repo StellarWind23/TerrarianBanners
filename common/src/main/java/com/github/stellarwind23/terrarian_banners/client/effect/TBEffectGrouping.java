@@ -125,7 +125,7 @@ public final class TBEffectGrouping {
     }
 
     private static void drawIcon(GuiGraphics g, RenderPipeline pipeline, Identifier mob, int x, int y, int w, int h, int color) {
-        int s = TBStyleType.EFFECT.size();
+        int s = TBStyleType.EFFECT.width();
         g.blit(pipeline, TBTextures.effect(mob), x, y, 0.0F, 0.0F, w, h, s, s, s, s, color);
     }
 

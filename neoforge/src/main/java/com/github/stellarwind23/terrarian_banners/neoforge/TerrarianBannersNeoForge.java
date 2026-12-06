@@ -61,7 +61,6 @@ public final class TerrarianBannersNeoForge {
     @SafeVarargs
     public static <E extends BlockEntity> Supplier<BlockEntityType<E>> registerBlockEntity(String name, BlockEntityType.BlockEntitySupplier<E> supplier, Supplier<? extends Block>... blocks) {
         return BLOCK_ENTITY_TYPES.register(name, () -> {
-            // .get() is called here, inside the supplier, which runs after registration
             HashSet<Block> blocksIn = new HashSet<>();
             for (Supplier<? extends Block> b : blocks) blocksIn.add(b.get());
             return new BlockEntityType<>(supplier, blocksIn);
